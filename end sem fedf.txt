@@ -1,0 +1,24 @@
+<<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Booking Portal</title>
+</head>
+<body>
+
+  <h2>Event Booking Portal</h2>
+
+  <button id="bookEventBtn">Book Event</button>
+
+  <p id="message" style="font-weight: bold; color: green; margin-top: 10px;"></p>
+
+  <script>
+    function handleBookEvent() {
+      document.getElementById("message").textContent = "Event Booked";
+    }
+
+    document.getElementById("bookEventBtn")
+      .addEventListener("click", handleBookEvent);
+  </script>
+
+</body>
+</html>
